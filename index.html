@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Glass Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+
+                📸 Glass Gallery
+
+            </div>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">Gallery</a></li>
+
+                <li><a href="#">Categories</a></li>
+
+                <li><a href="#">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <h1>
+
+            Explore Beautiful Moments
+
+        </h1>
+
+        <p>
+
+            A Modern Responsive Image Gallery
+
+        </p>
+
+    </section>
+
+    <section class="filters">
+
+        <button class="active" data-filter="all">All</button>
+
+        <button data-filter="nature">Nature</button>
+
+        <button data-filter="food">Food</button>
+
+        <button data-filter="travel">Travel</button>
+
+        <button data-filter="animals">Animals</button>
+
+    </section>
+
+    <section class="gallery">
+
+        <div class="card nature">
+
+            <img src="https://picsum.photos/id/1015/600/500">
+
+            <div class="overlay">
+
+                <h3>Nature</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card food">
+
+            <img src="https://picsum.photos/id/1080/600/500">
+
+            <div class="overlay">
+
+                <h3>Food</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card travel">
+
+            <img src="https://picsum.photos/id/1043/600/500">
+
+            <div class="overlay">
+
+                <h3>Travel</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card animals">
+
+            <img src="https://picsum.photos/id/237/600/500">
+
+            <div class="overlay">
+
+                <h3>Animals</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card nature">
+
+            <img src="https://picsum.photos/id/1016/600/500">
+
+            <div class="overlay">
+
+                <h3>Forest</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card food">
+
+            <img src="https://picsum.photos/id/292/600/500">
+
+            <div class="overlay">
+
+                <h3>Dessert</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card travel">
+
+            <img src="https://picsum.photos/id/1036/600/500">
+
+            <div class="overlay">
+
+                <h3>Beach</h3>
+
+            </div>
+
+        </div>
+
+        <div class="card animals">
+
+            <img src="https://picsum.photos/id/219/600/500">
+
+            <div class="overlay">
+
+                <h3>Horse</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div id="lightbox">
+
+        <span id="close">
+
+            &times;
+
+        </span>
+
+        <button id="prev">
+
+            ❮
+
+        </button>
+
+        <img id="lightbox-img">
+
+        <button id="next">
+
+            ❯
+
+        </button>
+
+        <div id="counter">
+
+            1 / 8
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>
+
+            Designed for CodeAlpha Frontend Internship ❤️
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
